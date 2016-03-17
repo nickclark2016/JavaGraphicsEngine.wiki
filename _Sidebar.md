@@ -3,4 +3,4 @@
 [Getting Started](https://github.com/dragonslayer0531/Luminos/wiki/Getting-Started)
 
 ### Tutorials
-[Creating the Display](https://github.com/dragonslayer0531/Luminos/wiki/Creating-the-Display)
+1. [Creating the Display](https://github.com/dragonslayer0531/Luminos/wiki/Creating-the-Display)
