@@ -7,3 +7,6 @@
 
 ### Using the Jar
 Coming Soon...
+
+### Documenting Usage of Luminos
+Luminos is a completely open source engine.  A reference to Luminos must be made somewhere easily accessible on the project, whether it be in an About section or the README file.  Luminos must also be sited in commenting on the main class of your program.  A license for usage is coming in the next few months.  It must be included in the root directory of your project.
